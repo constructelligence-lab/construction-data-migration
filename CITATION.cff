@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: If you use or adapt this work, please cite it as below.
+type: generic
+title: "Construction data migration guide and toolkit"
+abstract: "A practical guide and dependency-free toolkit for construction data migrations: profiling, mapping, to-the-cent reconciliation and schedule conversion checks."
+authors:
+  - name: Constructelligence
+    website: https://constructelligence.co
+repository-code: https://github.com/constructelligence-lab/construction-data-migration
+url: https://constructelligence.co
+license: MIT
+date-released: 2026-11-24
+keywords:
+  - "construction"
+  - "data migration"
+  - "erp"
+  - "reconciliation"
+  - "accounting"
