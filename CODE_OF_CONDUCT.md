@@ -8,6 +8,6 @@ other person knows something you do not.
 - Do not post confidential project, client or contract information in issues or pull requests. Redact it.
 - Maintainers may edit, hide or remove contributions that break these rules, and may block repeat offenders.
 
-Report a problem privately through a [security advisory](../../security/advisories/new) or by contacting
+Report a problem privately through a [security advisory](https://github.com/constructelligence-lab/construction-data-migration/security/advisories/new) or by contacting
 [Constructelligence](https://constructelligence.co). Reports are handled by the maintainers and kept
 confidential.
